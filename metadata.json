@@ -1,0 +1,15 @@
+{
+    "project_name": "data-prep-word-to-csv",
+    "project_description": "Jupyter notebook for converting word docs to csv",
+    "creators":
+    [
+        {
+            "orcid": "0009-0006-2241-3377",
+            "name": "Smith, Rosanna"
+        },
+        {
+            "orcid": "0000-0002-2118-3147",
+            "name": "Smith, River Tae"
+        }
+    ]
+}

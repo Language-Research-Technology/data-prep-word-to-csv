@@ -1,0 +1,9 @@
+[project]
+name = "data-prep-word-to-csv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "jupyter-server-proxy>=4.4.0",
+]
